@@ -1,0 +1,32 @@
+/app
+/node_modules
+/.vite
+/public/build
+/public/hot
+/bootstrap/ssr
+.env
+/database/*.sqlite
+/database/*.sqlite-*
+/database/*.db
+/app.exe
+/app.test
+/coverage.out
+/coverage.html
+
+# Go build output
+/bin/
+/dist/
+
+# Logs and temporary files
+*.log
+*.pid
+*.tmp
+
+# Local editor and operating system files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+/storage/framework/air
+/storage/framework/air-queue

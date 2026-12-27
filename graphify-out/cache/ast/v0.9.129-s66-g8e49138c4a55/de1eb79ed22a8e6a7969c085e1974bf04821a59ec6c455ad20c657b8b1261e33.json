@@ -1,0 +1,1 @@
+{"nodes": [{"id": "$graphify-root$_jobs_jobs_go", "label": "jobs.go", "file_type": "code", "source_file": "jobs/jobs.go", "source_location": "L1"}], "edges": [], "raw_calls": [], "go_imports": {}, "go_type_table": {"path": "$graphify-root$/jobs/jobs.go", "table": {"All": null}, "package_vars": {"All": null}, "package_path": "app/jobs"}}
